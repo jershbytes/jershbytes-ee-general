@@ -1,9 +1,12 @@
 ---
 collections:
-  - name: git+https://github.com/jershbytes/ansible-collection_jershbytes.git
+  - name: git+https://github.com/jershbytes/homelab-ansible.git
     type: git
     version: main
   - name: ansible.posix
   - name: community.general
   - name: community.proxmox
+
+roles:
+  - name: grzegorzfranus.package_update
 ...
